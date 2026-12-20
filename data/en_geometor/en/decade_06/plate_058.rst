@@ -1,0 +1,25 @@
+*Phylum of the Articulata (Gliedertiere); — Superclass of the Tracheata (Luftrohrtiere); — Class of the Insects (Insecta); — Order of the Butterflies and Moths (Lepidoptera); — Suborder of the Microlepidoptera (Kleinschmetterlinge); — Families of the Plume-Moths (Pterophorida, Figs. 1–3) and the True Moths (Tineida, Figs. 4–6).*
+
+The families of the moths (*Tineida*) and plume-moths (*Pterophorida*) contain the smallest, most delicate, and most inconspicuous butterflies. Nevertheless, many species of these so-called microlepidoptera are distinguished by very graceful forms, fine markings, and delicate colors. One need only inspect some of these little moths with the aid of a magnifying glass at low magnification to be convinced that these most modest representatives of the richly varied order of butterflies are in aesthetic respects not inferior to the larger, statelier, and more colorful forms of this splendid group. In extraordinary beauty and diversity of coloration and pattern, the butterflies surpass not only the majority of other insects, but invertebrate animals in general. This is conditioned by the diverse coloration and arrangement of the so-called "butterfly-dust." Each tiny grain of this dust is a leaf-like scale of ovoid or roof-tile shape (Figs. 2a, 2b, 5a, 5b). Viewed under strong magnification, these "scales" (properly leaf-shaped chitinous hairs) display a very fine striation.
+
+The ordinary moths (*Tineida*, Figs. 4–6) possess two pairs of undivided wings, like most other butterflies. The forewings are, as usual, broader and stronger than the hindwings, whose rear margin is heavily fringed.
+
+By contrast, the plume-moths or feather-sprites (*Pterophorida*, Figs. 1–3) are distinguished from all other butterflies in that the wings are deeply cleft or radially divided into lobes and the lobes are fringed like feathers. In the genus *Pterophorus* (Figs. 2, 3), the forewings are cleft into two, the hindwings into three; at rest the wings are folded together and held outstretched horizontally. In the genus *Alucita* (Fig. 1), both the broader forewings and the narrower hindwings are each split into six plumes; at rest the wings are spread out like a fan. Moreover, the plume-moths differ from all other butterflies by the striking length of their hind legs; the shanks (tibiae) are more than 2½ times as long as the thighs (femora).
+
+**Fig. 1. Alucita hexadactyla (Linné).** *(= Orneodes hexadactyla, Spuler.) Honeysuckle Many-Plumed Moth. 15 mm wide, magnified 8 times. Family of the Pterophorida. Subfamily of the Alucitida.*
+   The moth is colored brown, with yellow or grey zigzag transverse bands. It bears 24 dainty plumes, since both the longer forewings and the shorter hindwings are each split into six feathered rays.
+
+**Fig. 2. Pterophorus pentadactylus (Linné).** *(= Aciptilia pentadactyla, Hübner.) Snow Plume-Moth. 30 mm wide, magnified 6 times. Family of the Pterophorida. Subfamily of the Aciptilida.*
+   The entire moth is snow-white. The longer forewings are two-cleft, the shorter hindwings three-parted. The fine long fringes of the five dainty pairs of plumes are silver-white. The commonest species among the native plume-moths. **Figs. 2a and 2b.** Individual scales, strongly magnified.
+
+**Fig. 3. Pterophorus rhododactylus (Linné).** *(= Cnaemidophorus rhododactylus, Wallengren.) Rose Plume-Moth. 24 mm wide, magnified 5 times. Family of the Pterophorida. Subfamily of the Aciptilida.*
+   The moth is colored yellowish-reddish. The two-cleft forewings are adorned with white bands and lateral spots, with a brown transverse band and marginal line. The three-parted hindwings are heavily ciliated and bear a brown spot before the tip.
+
+**Fig. 4. Lithocolletis populifolia (Treitschke).** *(= Gracilaria populifolia, Zeller.) Poplar-Leaf Moth. 8 mm wide, magnified 15 times. Family of the Tineida. Subfamily of the Lithocolletida.*
+   The moth is brownish in color. The forewings are brown with white, angular spots, long-fringed along the hind margin. The hindwings are very narrow, brownish-grey, densely beset with long yellow cilia.
+
+**Fig. 5. Plutella xylostella (Zeller).** *(= Cerostoma xylostella, Latreille.) Honeysuckle Hook-Moth. 20 mm wide, magnified 7 times. Family of the Tineida. Subfamily of the Plutellida.*
+   The moth is brownish in color. The forewings are harp-shaped, curved like a hook at the tip, brown, yellow along the fringed rear margin. The oblong-oval hindwings are reddish silver-grey, beset with long cilia. **Figs. 5a and 5b.** Individual scales, strongly magnified.
+
+**Fig. 6. Harpella geoffroyella (Schranck).** *(= Geoffroyella gruneriella, Schäffer.) Yellow Harp-Moth. 19 mm wide, magnified 7 times. Family of the Tineida. Subfamily of the Gelechida.*
+   The moth is yellowish in color. The forewings are divided into two fields by two pale-yellow triangular spots. The inner field is ochre-yellow, cinnamon-brown toward the outside, adorned with green-silver, black-bordered streaks. The outer field is yellow-brown with black-brown stripes and margin. The hindwings are long-ciliated and brownish-grey.

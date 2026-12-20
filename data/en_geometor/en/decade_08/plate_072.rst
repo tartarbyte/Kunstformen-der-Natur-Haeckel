@@ -1,0 +1,32 @@
+*Phylum of the Prothallophyte Plants (Diaphyta or Archegoniata); — Superclass of the Bryophytes or Moss-Plants (Bryophyta); — Class of the True Mosses (Muscinae).*
+
+Mosses are well known to be the smallest and least conspicuous among all land-dwelling plants; they also display the simplest structure among all cormophytes or stem-plants—that is, those growths whose body is differentiated into stem and leaf (in contrast to the thallophytes or thallus-plants, the algae and fungi). Yet mosses nevertheless play not only a physiologically very important role in the plant life of our earth, but are also of high morphological interest despite their simple bodily construction. In the true mosses (*Muscinae*), the simple stock or cormus of the moss body always consists of a delicate, thread-like stem bearing many leaves, and of a very small, inconspicuous blossom containing male organs (antheridia) and female organs (archegonia). The egg cells contained within the latter are fertilized by the motile sperm cells formed in the antheridia and then develop into a spore capsule (*sporogonium*). This "moss fruit" or "moss urn" usually appears as an oblong-oval or flask-shaped capsule colored yellow, red, or brown, within whose interior the asexual germ cells—the spores—develop. The latter emerge from the ripe moss fruit through an opening after the firm capsule wall has either split apart into valves (*Andreaea*, Fig. 12) or lifted off an apical lid (*Physcomitrium*, Figs. 8–10). Most often the spore capsule is covered by a silk-like or felt-like hood (*calyptra*) that is cast off later (*Polytrichum commune*, Fig. 3, upper right).
+
+In beauty of form—both as a whole and in the individual parts of the body—as well as in diversity of structure, the tiny mosses are in no way inferior to the great figures of the higher plant world. Yet one needs a hand lens even at low magnification (4–8×) in order to recognize these hidden "art forms of nature." Only upon applying high magnification (200–400×) does the full abundance of beautiful motifs concealed in these delicate plant forms reveal itself completely. In particular, the fine cellular meshwork of the tender leaves then offers lovely motifs for embroidery patterns, while the capsule with its dainty lid and toothed mouth-rim provides models for urns and flasks.
+
+At low magnification and in natural colors, our plate depicts a moss forest composed of a number of different native moss species. Viewed as a landscape, such a miniature woodland appears no less lovely and captivating than a tropical primeval forest composed of a great number of different tree species. The subtle gradations of the various color tones are no less charming: the lighter or darker, mostly warm or yellowish green of the delicate leaflets; the red and brown of the gracefully curved stems; and the richly nuanced yellow, red, and brown of the daintily shaped fruits.
+
+At upper left (Fig. 1), rising above the other mosses, stands the gracefully sweeping *Thamnium alopecurum*, the foxtail moss, one of the stateliest tree-like moss species of our homeland. Its sturdy dark-green, richly leafy branches are entwined by the very delicate and fine boughs of the climbing liana-moss (*Eurhynchium praelongum*, Fig. 2). Opposite on the right, high above, rise the robust fruits of the tall grenadier moss (*Polytrichum commune*, Fig. 3), helmeted with a bell-shaped fur cap. Directly beside it at the right margin stands a single stem of peat moss (*Sphagnum cymbifolium*, Fig. 4); its slender, pale, toothed leaves form two regular whorls above, from which rises a coronet of small, button-shaped, long-stalked fruits.
+
+The center of the composition is occupied by a cluster of the graceful umbrella moss (*Splachnum luteum*, Fig. 5); its small fruits are distinguished by a very large, umbrella-shaped basal expansion (*apophysis*) that looks like an open yellow parasol. To its left (at the middle of the left margin) the handsome star-moss (*Mnium undulatum*, Fig. 6) shines forth like a palm; from the center of a luxuriant star-shaped leaf rosette rises, on slender red stalks, a bouquet of nodding fruits with daintily toothed mouths. Opposite on the right appear three larger, likewise overhanging fruits of the handsome rose-moss (*Rhodobryum roseum*, Fig. 7), whose three long fruit stalks emerge from the center of a star-shaped leaf rosette.
+
+A number of smaller and lower mosses carpet the floor of the moss forest below. In the lower-left corner stand three species of the dwarf bladder-moss (*Physcomitrium*) side by side: at the far left the small urns of *Physcomitrium acuminatum* (Fig. 8); beneath them the conical fruits with pointed hood of *Physcomitrium ericetorum* (Fig. 9); and immediately to the right the spherical urns of *Physcomitrium sphaericum* (Fig. 10). At the very bottom on the ground (in the center) lie three reddish little heads of a peat moss (*Sphagnum medium*, Fig. 11). Rising high above these are four stems of the scale-leaved rock-moss (*Andreaea Thedenii*, Fig. 12); of its three red fruits, one (left) is still closed, whereas the other two have split open into four valves. To the right stand three broad, triangular stocks of the doubly pinnate fern-moss (*Hypnum castrense*, Fig. 13), closely resembling miniature fern fronds. Beneath them in the foreground stands a tuft of a parasol-moss (*Tetraplodon urceolatus*, Fig. 14); finally, in the lower-right corner appear two species of the small double-tooth moss (*Dissodon*), *D. Hornschuchii* on the left (Fig. 15) and *D. Froelichii* beside it (Fig. 16).
+
+**Index of Species Depicted on Plate 72**
+
+- **Fig. 1.** *Thamnium alopecurum* (Linnaeus)
+- **Fig. 2.** *Eurhynchium praelongum* (Linnaeus)
+- **Fig. 3.** *Polytrichum commune* (Linnaeus)
+- **Fig. 4.** *Sphagnum cymbifolium* (Ehrhard)
+- **Fig. 5.** *Splachnum luteum* (Linnaeus)
+- **Fig. 6.** *Mnium undulatum* (Hedwig)
+- **Fig. 7.** *Rhodobryum roseum* (Schreber)
+- **Fig. 8.** *Physcomitrium acuminatum* (Schleicher)
+- **Fig. 9.** *Physcomitrium ericetorum* (De Notaris)
+- **Fig. 10.** *Physcomitrium sphaericum* (Schwaegrichen)
+- **Fig. 11.** *Sphagnum medium* (Limpricht)
+- **Fig. 12.** *Andreaea Thedenii* (Schimper)
+- **Fig. 13.** *Hypnum castrense* (Linnaeus)
+- **Fig. 14.** *Tetraplodon urceolatus* (Schimper)
+- **Fig. 15.** *Dissodon Hornschuchii* (Greville)
+- **Fig. 16.** *Dissodon Froelichii* (Hedwig)

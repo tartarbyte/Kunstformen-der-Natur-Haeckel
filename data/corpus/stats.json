@@ -1,0 +1,71 @@
+{
+ "schema_version": "1",
+ "voci": 100,
+ "tavole_mancanti": [],
+ "per_volume": {
+  "1": 50,
+  "2": 50
+ },
+ "figure": 1046,
+ "paragrafi": 275,
+ "caratteri": 630802,
+ "senza_flag": 27,
+ "flag": {
+  "figure_mancanti": 38,
+  "figure_doppie": 32,
+  "tavola_non_nel_slice": 26,
+  "tavola_per_posizione": 19,
+  "tavola_per_inchiostro": 4,
+  "tavola_per_posizione_ambigua": 2
+ },
+ "senza_pagina_tavola": [],
+ "classi_grandezza": {
+  "I": 25,
+  "I,II": 2,
+  "II": 26,
+  "III": 22,
+  "II,III": 3,
+  "III-V": 1,
+  "I—IV": 1,
+  "II,I": 1,
+  "V": 4,
+  "IV": 2,
+  "III,II": 10,
+  "III,IV": 2,
+  "III II": 1
+ },
+ "senza_classe": [],
+ "classi_ambigue": [
+  15,
+  35,
+  97
+ ],
+ "classi_multiple": [
+  5,
+  9,
+  26,
+  29,
+  39,
+  50,
+  59,
+  60,
+  63,
+  70,
+  77,
+  83,
+  87,
+  90,
+  94,
+  95,
+  96,
+  98
+ ],
+ "supplemento": {
+  "fogli": 51,
+  "prosa": 45,
+  "tabelle": 4,
+  "paratesto": 2,
+  "caratteri": 214342,
+  "paragrafi": 304
+ }
+}

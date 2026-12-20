@@ -1,0 +1,141 @@
+[
+ {
+  "id": "paratesto",
+  "tipo": "paratesto",
+  "titolo_note": "frontespizio e avviso dell'editore",
+  "leaf_da": 116,
+  "leaf_a": 117,
+  "pagine": null,
+  "fogli": 2,
+  "paragrafi": 7,
+  "caratteri": 216,
+  "titoli_ocr": [
+   "Von",
+   "•«••►"
+  ]
+ },
+ {
+  "id": "prolegomena",
+  "tipo": "prosa",
+  "titolo_note": "~giad?xvovt. (Προλεγόμενα)",
+  "leaf_da": 118,
+  "leaf_a": 121,
+  "pagine": "4-7",
+  "fogli": 4,
+  "paragrafi": 94,
+  "caratteri": 9765,
+  "titoli_ocr": [
+   "~giad?xvovt.",
+   "I. &ie 9fatuvformen.",
+   "C. Sie ithtnftfortnen ber SHebertiere",
+   "72 Polytricbum II"
+  ]
+ },
+ {
+  "id": "I",
+  "tipo": "prosa",
+  "titolo_note": "I. Die Bauformen",
+  "leaf_da": 122,
+  "leaf_a": 123,
+  "pagine": "8-9",
+  "fogli": 2,
+  "paragrafi": 6,
+  "caratteri": 8223,
+  "titoli_ocr": [
+   "I. Mt Baütrf0rmetL"
+  ]
+ },
+ {
+  "id": "II",
+  "tipo": "prosa",
+  "titolo_note": "II. Die Grundformen der Organismen",
+  "leaf_da": 124,
+  "leaf_a": 126,
+  "pagine": "10-12",
+  "fogli": 3,
+  "paragrafi": 16,
+  "caratteri": 13733,
+  "titoli_ocr": [
+   "II. Mt ©nmtifflrmen ber ©rgantemen."
+  ]
+ },
+ {
+  "id": "III",
+  "tipo": "prosa",
+  "titolo_note": "III. Die Kunstformen",
+  "leaf_da": 127,
+  "leaf_a": 162,
+  "pagine": "13-48",
+  "fogli": 36,
+  "paragrafi": 181,
+  "caratteri": 164203,
+  "titoli_ocr": [
+   "III. Mt Kunpformen",
+   "A. ptc Jurnffformen öetr ^eHinge",
+   "A. 2) Paulotomea. 211S cd)te cingellige",
+   "A. 4) Desmidiea (SEafel 24, ^ierbinge,",
+   "A. 7) Siphoneae (Safct 64). Diiefenatgetten,",
+   "A. 10) Lofoosa (£appinge). SRit biefer nic-"
+  ]
+ },
+ {
+  "id": "tabella_1",
+  "tipo": "tabella",
+  "titolo_note": "Erste Tabelle",
+  "leaf_da": 163,
+  "leaf_a": 163,
+  "pagine": "49-49",
+  "fogli": 1,
+  "paragrafi": 0,
+  "caratteri": 2642,
+  "titoli_ocr": [
+   "(Srfte Xahtüt: Crbmmg bcr Rimbert Xcifcln ber „Shutftfonncu bcr üftatur\" uarf) ber tyftcmatiftficn",
+   "Oieifjenfülgc bcr Älafjcn."
+  ]
+ },
+ {
+  "id": "tabella_2",
+  "tipo": "tabella",
+  "titolo_note": "Zweite Tabelle",
+  "leaf_da": 164,
+  "leaf_a": 164,
+  "pagine": "50-50",
+  "fogli": 1,
+  "paragrafi": 0,
+  "caratteri": 5202,
+  "titoli_ocr": [
+   "gfocite £aücUe: Ükrfidjt üBcr btc ^aitytgruppcn bcr ßcomctrijdjcn ©runbformcu",
+   "(^omotpljologifdjcs Sijftcm; oergleidje ©. 11)."
+  ]
+ },
+ {
+  "id": "tabella_3",
+  "tipo": "tabella",
+  "titolo_note": "Dritte Tabelle",
+  "leaf_da": 165,
+  "leaf_a": 165,
+  "pagine": "51-51",
+  "fogli": 1,
+  "paragrafi": 0,
+  "caratteri": 5262,
+  "titoli_ocr": [
+   "dritte XabtUt: SWorttfloIogtfdicä Stiftern ber Organismen. I.",
+   "I. grßes \"«Heid): ^rotiflen ober JJelltnge.   finjefftge, geroeßfofe Organismen."
+  ]
+ },
+ {
+  "id": "tabella_4",
+  "tipo": "tabella",
+  "titolo_note": "Vierte Tabelle",
+  "leaf_da": 166,
+  "leaf_a": 166,
+  "pagine": null,
+  "fogli": 1,
+  "paragrafi": 0,
+  "caratteri": 5096,
+  "titoli_ocr": [
+   "Vierte SaüeUe: SOJotjrijologifdjcS ©tjftem bcr Drgam§meu. II.",
+   "II.B. SSicrtcö Unterteil: Metazoa. &cmbtittt. pa^moptjage ^iftouen."
+  ]
+ }
+]

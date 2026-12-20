@@ -1,0 +1,94 @@
+{
+  "opera": "Ernst Haeckel — Kunstformen der Natur (Leipzig und Wien, Verlag des Bibliographischen Instituts, 1899–1904; edizione collettiva 1904 in 2 volumi)",
+  "fonte": "Internet Archive; copia primaria proposta: coppia University of North Carolina at Chapel Hill kunstformenderna01haec (v.1) + kunstformenderna02haec (v.2), 350 ppi, ABBYY GZ + hOCR + JP2",
+  "stato": "FASE 0-1: mappa sorgente proposta, GATE in attesa di approvazione. Nessun download di corpus, nessun commit.",
+  "note": "Opera non paginata (salvo il Supplemento, pp. 1–51 in 02haec): la mappa è per leaf (seq). Indici search-inside sono 0-based e da allineare a leafNum nel pilota per CONTENUTO. Ordine interno di 02haec irregolare: descrizioni Tafel 81–100, poi Supplemento, poi Tafel 51–80. Veline/overlay segnalate su alcune tavole. Supplemento: saggio + 4 tabelle sistematiche.",
+  "volumi": [
+    {
+      "volume": 1,
+      "nome": "Kunstformen der Natur — v.1: Lieferung 1–5, Tafel 1–50 + testo descrittivo",
+      "item": "kunstformenderna01haec",
+      "url": "https://archive.org/details/kunstformenderna01haec",
+      "contributor": "University Library, University of North Carolina at Chapel Hill",
+      "dir": "/24/items/kunstformenderna01haec",
+      "server": "ia800907.us.archive.org",
+      "ppi": 350,
+      "immagini": 254,
+      "lccn": "22022614",
+      "pagine_stampate": "nessuna (volume non paginato; page_numbers.json: 228 pagine, 0 ancore)",
+      "frontespizio_verificato": "Kunstformen der Natur. Von Prof. Dr. Ernst Haeckel. Erste Sammlung, Fünfzig Illustrationstafeln mit beschreibendem Text. Leipzig und Wien. Verlag des Bibliographischen Instituts. (OCR Fraktur)",
+      "indice_tavole": "Tafel 1 Circogonia (search-inside p. 11) … Tafel 50 Sporadipus (p. 249); 0 match per Allgemeine Erläuterung/Supplement-heft → il Supplemento non è nel v.1",
+      "offset": [],
+      "file": {
+        "pdf": "kunstformenderna01haec.pdf",
+        "abbyy": "kunstformenderna01haec_abbyy.gz",
+        "hocr": "kunstformenderna01haec_hocr.html",
+        "hocr_pageindex": "kunstformenderna01haec_hocr_pageindex.json.gz",
+        "chocr": "kunstformenderna01haec_chocr.html.gz",
+        "djvu_xml": "kunstformenderna01haec_djvu.xml",
+        "djvu_txt": "kunstformenderna01haec_djvu.txt",
+        "scandata": "kunstformenderna01haec_scandata.xml",
+        "page_numbers": "kunstformenderna01haec_page_numbers.json",
+        "jp2": "kunstformenderna01haec_jp2.zip"
+      },
+      "note": "«Some plates have transparent overlays» (metadati). Note IA: «No copyright page found. No pagination found.» Testo PDF 228 pp. vs 254 leaf (salta 26 bianchi): mappa leaf→pdf per contenuto in extract_spans.py."
+    },
+    {
+      "volume": 2,
+      "nome": "Kunstformen der Natur — v.2: Lieferung 6–10 (Tafel 51–100) + Lieferung 11 Supplemento (51 pp.)",
+      "item": "kunstformenderna02haec",
+      "url": "https://archive.org/details/kunstformenderna02haec",
+      "contributor": "University Library, University of North Carolina at Chapel Hill",
+      "dir": "/0/items/kunstformenderna02haec",
+      "server": "ia903205.us.archive.org",
+      "ppi": 350,
+      "immagini": 338,
+      "lccn": "22022614",
+      "pagine_stampate": "Supplemento: 1–51 (non numerate 1–3; pagine stampate 4–51 = leaf 118–165); tavole e testo non paginati",
+      "frontespizio_verificato": "djvu.txt inizia con il Verzeichnis annotato: Tafel 81 Lagena … Tafel 100 Callocystis (metadati: «Supplement-heft: Allgemeine Erläuterung und systematische Übersicht, pages 1–51 (2nd sequence)»)",
+      "indice_tavole": "Verzeichnis Tafel 81–100 in testa; descrizioni 81–100 (search-inside p. 9→109); Allgemeine Erläuterung (p. 115); descrizioni 51–80 (p. 177→333) — ordine irregolare, da ricavare dal contenuto",
+      "offset": [
+        {"leaf_da": 118, "leaf_a": 165, "offset": 114, "stampata_da": 4, "stampata_a": 51, "ancore_ocr": 48}
+      ],
+      "formula": "stampata = leaf - 114 (solo Supplemento); altrove nessuna pagina stampata",
+      "file": {
+        "pdf": "kunstformenderna02haec.pdf",
+        "abbyy": "kunstformenderna02haec_abbyy.gz",
+        "hocr": "kunstformenderna02haec_hocr.html",
+        "hocr_pageindex": "kunstformenderna02haec_hocr_pageindex.json.gz",
+        "chocr": "kunstformenderna02haec_chocr.html.gz",
+        "djvu_xml": "kunstformenderna02haec_djvu.xml",
+        "djvu_txt": "kunstformenderna02haec_djvu.txt",
+        "scandata": "kunstformenderna02haec_scandata.xml",
+        "page_numbers": "kunstformenderna02haec_page_numbers.json",
+        "jp2": "kunstformenderna02haec_jp2.zip"
+      },
+      "note": "«Some plates have transparent overlays» (metadati). page_numbers.json: 292 pagine, 48 ancore (leaf 118–165 = pp. 4–51)."
+    }
+  ],
+  "copie_controllo": [
+    {"item": "KunstformenderN00Haec", "ruolo": "controllo/backup", "biblioteca": "Smithsonian Libraries / BHL", "data": 1899, "ppi": 300, "img": 600, "abbyy": false, "diritti": "Public domain (BHL)", "note": "volume unico, copertine originali dei 10 fascicoli; usata anche da geometor/haeckel; solo hOCR/DjVu XML"},
+    {"item": "kunstformenderna00haec", "ruolo": "controllo/backup", "biblioteca": "Univ. Illinois Urbana-Champaign / BHL", "data": 1904, "ppi": 300, "img": 556, "abbyy": false, "diritti": "Public domain (BHL)", "note": "«plates interspersed with text pages»; solo hOCR/DjVu XML"},
+    {"item": "Kunstformen-der-Natur-PHAIDRA_o_420516", "ruolo": "scartata", "biblioteca": "Università di Padova (PHAIDRA)", "data": 1899, "ppi": null, "img": 554, "abbyy": true, "diritti": "item CC BY-NC-SA 4.0", "note": "ABBYY presente ma OCR Fraktur peggiore nel campione"}
+  ],
+  "esclusi": [
+    {"item": "kunstformen-der-natur-ernst-haeckel", "motivo": "metadati assenti; contenuto «image»/non edizione completa"},
+    {"item": "kunstformen-der-natur-ernst-haeckel-1899", "motivo": "metadati assenti; «image»/non edizione completa"},
+    {"item": "haeckel_kunstformen_der_natur", "motivo": "derivato (431 img), nessun dato bibliografico"},
+    {"item": "kunstformen-der-natur-*-1904-endlos (10 item: Actiniae, Arachnida, Batrachia, Calcispongiae, Chiroptera, Lichenes, Prosobranchia, Stephoidea ×2, Trochilidae)", "motivo": "tavole singole (item «image»), non edizione completa"}
+  ],
+  "prior_art": [
+    {"repo": "geometor/haeckel", "url": "https://github.com/geometor/haeckel", "licenza": "MIT", "note": "codex digitale della copia Smithsonian: folio_map.json, structure_map.json, 100 tavole + 8 sezioni Supplemento, traduzioni en/, SVG; non corpus OCR fedele → solo confronto indice"}
+  ],
+  "controllo_indice_tavole": [
+    {"fonte": "Wikimedia Commons — Category:Kunstformen der Natur", "url": "https://commons.wikimedia.org/wiki/Category:Kunstformen_der_Natur", "stato": "~ da verificare"},
+    {"fonte": "madten.com — lista per numero di tavola", "url": "https://www.madten.com/reference/haeckel-kunstformen-der-natur-plates", "stato": "~ da verificare"},
+    {"fonte": "Wikipedia (en) — Kunstformen der Natur", "url": "https://en.wikipedia.org/wiki/Kunstformen_der_Natur", "stato": "~ da verificare"}
+  ],
+  "provenance": "PROVENANCE.md (robots verbatim, UA, decisioni, dettagli fase 0-1)",
+  "recon": {
+    "data": "2026-12-20",
+    "metodo": "solo lettura: robots.txt, advancedsearch.php, /metadata/<id>, finestre Range su _djvu.txt/_scandata.xml/_page_numbers.json, search-inside IA",
+    "richieste": "~70, ritmo 0,5 req/s; tutte 200/206 tranne 1 timeout (gutenberg.org/robots.txt)"
+  }
+}

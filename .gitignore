@@ -1,0 +1,21 @@
+# Kunstformen der Natur — artefatti rigenerabili e dati grezzi fuori dal repo
+.venv/
+.tools/
+__pycache__/
+*.pyc
+logs/
+site/
+.netlify/
+*.sqlite
+*.log
+# cache OCR Tesseract (rigenerabile con ocr_tess.py)
+data/ocr2/
+# download grezzi: nel repo solo i PDF dei due volumi usati dal build del sito
+data/pilot/raw/*
+!data/pilot/raw/kunstformenderna01haec.pdf
+data/vol2/raw/*
+!data/vol2/raw/kunstformenderna02haec.pdf
+# immagini di ricognizione non usate
+data/t17/raw/probe_*.jpg
+data/t17/raw/t17_n90.jpg
+data/recuperi/raw/cand_*

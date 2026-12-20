@@ -1,0 +1,23 @@
+*Phylum of the Cnidaria (Nesseltiere); — Class of the Acraspedae (Lappenquallen); — Order of the Discomedusae (Scheibenquallen); — Suborder of the Cannostomae (Rohrmündige).*
+
+The tube-mouthed medusae (*Cannostomae*) form the oldest of the three suborders of the disc-medusae or *Discomedusae*, characterized by the possession of a long mouth-tube arising below from the center of the umbrella. At its lower end this cylindrical or four-sided prismatic mouth-tube splits into four short, often ruffled lobes surrounding the four-cornered mouth-opening. Above, the mouth-tube leads into the central stomach cavity, in which four interradial gastric threads (*gastral filaments*, Fig. 5), or tufts of such digestive threads (Fig. 1), move freely. Outward from these lie four or eight rounded sexual glands in the lower stomach wall (Figs. 1, 2, and 9). The umbrella margin is split externally into 16 lobes; between these sit alternately eight adradial mobile tentacles and eight sensory clubs or rhopalia (four perradial and four interradial). Each sensory club is composed of an eye, an auditory vesicle, and an olfactory pit.
+
+**Figs. 1, 2. Linantha lunulata** *(Haeckel)*.
+   **Fig. 1.** Inferior view of the medusa hovering quietly with outspread tentacles at the surface of the sea. In the center the oral cross is visible, surrounded by four ruffled oral lobes; these lie in the rays of the first order (perradial). Alternating with them externally are four granular ovaries in the rays of the second order (interradial); on the inner side of each ovary lies a tuft of small gastric tentacles (gastral filaments). The octagonal ring composed of parallel fibers on their outer side is the coronal muscle of the lower umbrella surface (*subumbrella*). Outward from it the umbrella margin is cleft into eight pairs of ovoid marginal lobes, each containing two delicately branched lobe-pouches separated by a subradial lobe-clasp. Between the marginal lobes sit alternately eight sensory clubs and eight adradial tentacles (in the rays of the third order).
+
+   **Fig. 2.** Side view of the same medusa. From the center of the lower umbrella surface hangs down the mouth-tube, cleft below into the four oral lobes.
+
+**Figs. 3–5. Palephyra primigenia** *(Haeckel)*.
+   Three different views of the medusa, drawn from life in the Red Sea in 1873. Fig. 3 swimming freely with outstretched, mobile mouth-tube; the four ruffled lobes of the mouth-opening (below) are folded back upward, as are the eight adradial tentacles on the umbrella margin. Fig. 4 sinking slowly, with shortened, straight mouth-tube and completely folded-back oral lobes; the eight tentacles are tucked downward and inward. Fig. 5 sunken and resting on the bottom of the glass vessel, where the four outspread oral lobes serve as supporting feet; the mouth-tube is shortened, and the eight tentacles are bent like hooks.
+
+**Fig. 6. Zonephyra zonaria** *(Haeckel)*.
+   The free-swimming medusa bends its mouth-stalk and opens below the four-cornered mouth, which is not drawn out into lobes. Between the 16 marginal lobes of the umbrella (corresponding to 16 fine radial ribs on the upper convex umbrella surface) sit eight tentacles and eight sensory clubs.
+
+**Fig. 7. Strobila monodisca** *(Haeckel)*.
+   Juvenile stage of a disc-medusa, composed of a bell-shaped polyp-nurse (*scyphostoma*, above) and a budding medusa-disk (*ephyra*, below). In most *Discomedusae* an alternation of generations occurs, in which a cup-polyp develops from the eggs of the medusa and attaches itself. This bell-shaped scyphostoma (with four interradial gastric ridges) ordinarily produces numerous medusae by budding, which detach themselves. In the case depicted here only one such medusa has formed, with eight pairs of elongated marginal lobes.
+
+**Fig. 8. Nauphanta Challengeri** *(Haeckel)*.
+   View of the medusa from above. The outer umbrella surface (*exumbrella*) is divided by a deep annular furrow into an inner and an outer wreath. The inner wreath is divided into 16 equal fields. The 16 cushions of the outer wreath are unequal; eight narrower principal ones (bearing sensory clubs) alternate regularly with eight broader (adradial) ones carrying curved tentacles.
+
+**Fig. 9. Atolla Wyvillei** *(Haeckel)*.
+   View of the medusa from below. The central four-cornered mouth-opening is surrounded by four cheek-pouches. Outward from these lie eight rounded sexual glands (gonads), separated pairwise by radial muscles. Along the rim of the lower umbrella surface (*subumbrella*) two ring-shaped coronal muscles are visible, a thin inner one and a thick outer one. The blunt marginal lobes protruding outward beyond them alternate regularly with thin thread-like tentacles.

@@ -1,0 +1,42 @@
+{
+ "4": {
+  "seq": null,
+  "pdf_page": null,
+  "fonte": "smithsonian",
+  "n": 30,
+  "file": "img/tavole/04.jpg",
+  "img_src": "data/recuperi/raw/tavola_04.jpg"
+ },
+ "23": {
+  "seq": null,
+  "pdf_page": null,
+  "fonte": "smithsonian",
+  "n": 122,
+  "file": "img/tavole/23.jpg",
+  "img_src": "data/recuperi/raw/tavola_23.jpg"
+ },
+ "70": {
+  "seq": null,
+  "pdf_page": null,
+  "fonte": "smithsonian",
+  "n": 368,
+  "file": "img/tavole/70.jpg",
+  "img_src": "data/recuperi/raw/tavola_70.jpg"
+ },
+ "78": {
+  "seq": null,
+  "pdf_page": null,
+  "fonte": "smithsonian",
+  "n": 412,
+  "file": "img/tavole/78.jpg",
+  "img_src": "data/recuperi/raw/tavola_78.jpg"
+ },
+ "91": {
+  "seq": null,
+  "pdf_page": null,
+  "fonte": "smithsonian",
+  "n": 492,
+  "file": "img/tavole/91.jpg",
+  "img_src": "data/recuperi/raw/tavola_91.jpg"
+ }
+}
