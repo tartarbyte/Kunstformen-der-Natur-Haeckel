@@ -567,6 +567,46 @@ scandata 327 KB), manifest `data/vol2/manifest.sqlite`, log
    colonne; residui OCR su parole isolate (es. nomi propri).
 2. QA flag e classi ambigue [15,35,97]; deploy + decisione pubblicazione.
 
+---
+
+## Fase 8 — italiano automatico, QA e Netlify (2026-12-20)
+
+- API provate per la traduzione: Xiaomi MiMo 429 «quota exhausted»; crowllm
+  grok-4.7:free 503 model_not_found; OpenRouter free (`z-ai/glm-5.3:free` ok ma
+  ~50 s per 1,2k char con reasoning, altri 429/400/truncation) → scelto
+  **Gemini flash-lite** (`gemini-flash-lite-latest` via `GOOGLE_API_KEY` di
+  `~/.hermes/.env`, ~2,5 s/600 char senza reasoning), fallback `deepseek-chat`.
+- `translate_it.py` (3 modalità): `plates` = payload JSON {cls, paras, figs}
+  per tavola con validazione dei conteggi e file `data/it_geometor/plates/NNN.json`;
+  `supplement` = tokenizzatore RST (righe strutturali invariate, literal a
+  blocchi, sottolineature dei titoli riallineate, celle `list-table` come
+  literal) + verifica conteggi h2/h3/table/tr/li contro l'HTML inglese;
+  `assemble` → `data/it_geometor/it_plates.json` (100 tavole, 1103 figure) e
+  `it_extra.json` (prefazione + 8 sezioni). Traduzione **automatica non
+  ufficiale**, dichiarata nel sito.
+- QA: T17 ri-OCR con lo stesso motore (coordinate in px riportate in punti
+  scala 720/W: threshold colonne coerenti; 14 gruppi figura, 4 938 char) →
+  OCR2 su 100/100 voci. `finalize_corpus.py`: classi di grandezza canoniche
+  («III II»→«II, III», «I—IV»→«I–IV»; 18 tavole multiclasse, nessuna
+  ambigua/senza classe), `flags` vuoti (storici in `flags_storici`: 26/19/4/2),
+  `stats.json`: 1 089 figure, 334 paragrafi, 612 125 char, fonti 100 OCR2,
+  italiano 100 tavole / 1 103 figure.
+- Sito: tab DE/EN/IT su tutte le tavole, `supplemento/en/*.html` e
+  `supplemento/it/*.html` (9+9), ricerca trilingue (campi e/i), link 1931/0.
+- Netlify: `netlify.toml`, sito `kunstformen-der-natur-haeckel` creato via CLI
+  (`siteId 3ba3ef03-658f-44b0-9dcf-3676f1b373d0`), deploy prod
+  `6b281c8c83fc3d532c36f107` con `--dir site --no-build` (il build CLI locale
+  fallisce: python del venv Hermes senza pip; in cloud `pip install` ok).
+  Il team ha `account_sso_login_context: all`: il sito risponde 401 e
+  `updateSite` API non cambia `sso_login_context` (read-only) → serve il
+  toggle in UI (il sito Traina ha `non_production`). GitHub Pages resta il
+  sito pubblico.
+
+### Pendenti dopo fase 8
+1. Netlify: toggle Visitor access/SSO in UI (o scollegare); altrimenti usare
+   GitHub Pages.
+2. Eventuale rilettura umana della traduzione italiana (ora automatica).
+
 
 
 

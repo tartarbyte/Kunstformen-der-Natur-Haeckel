@@ -285,6 +285,9 @@ def main():
     nz = 0
     for e in entries:
         pages = []
+        if e["numero"] == 17 and not e.get("pagine"):
+            pages = [ocr.get((1, 900)), ocr.get((1, 901))]
+            pages = [p for p in pages if p]
         for seq in e.get("pagine", []):
             r = ocr.get((e["volume"], seq))
             if r:

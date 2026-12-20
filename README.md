@@ -6,13 +6,16 @@ testo descrittivo per tavola + *Supplement-Heft* (51 pp. di prosa, 4 tabelle
 sistematiche, elenco delle classi di grandezza).
 
 Progetto gemello di quelli su GDLI, Traina e Ripa: trascrizione dal facsimile,
-struttura per voce, sito di lettura bilingue (tedesco + inglese MIT).
+struttura per voce, sito di lettura trilingue (tedesco OCR, inglese MIT,
+italiano automatico).
 
-> 🌐 **Sito**: <https://tartarbyte.github.io/Kunstformen-der-Natur-Haeckel/>
+> 🌐 **Sito**: GitHub Pages <https://tartarbyte.github.io/Kunstformen-der-Natur-Haeckel/>
+> · Netlify <https://kunstformen-der-natur-haeckel.netlify.app>
 > 📦 **Dataset**: `data/corpus/voci_ocr2.jsonl`, `supplemento_ocr2.jsonl`,
-> `data/en_geometor/en_plates.json`
+> `data/en_geometor/en_plates.json`, `data/it_geometor/it_plates.json`
 > 📜 **Licenza**: codice MIT · dati CC BY 4.0 · facsimili e testo in pubblico
-> dominio · traduzione inglese MIT (© 2026 phiarchitect, geometor/haeckel)
+> dominio · traduzione inglese MIT (© 2026 phiarchitect, geometor/haeckel) ·
+> traduzione italiana automatica (non ufficiale)
 
 ## Stato
 
@@ -23,30 +26,47 @@ copia UNC + T17 «Porpema» dalla copia Smithsonian; Supplemento strutturato) e
 | numeri | valore |
 |---|---|
 | voci tavola | 100 (Tafel 1–100; T17 dalla copia Smithsonian) |
-| figure (didascalie) | 1075 (`voci_ocr2.jsonl`; 1046 nel vecchio corpus conservato in `voci.jsonl`) |
-| paragrafi di prosa | 331 |
-| caratteri (`testo_integrale`) | 607 187 |
-| voci senza flag | 27 |
-| flag residui (storici): `tavola_non_nel_slice` / `tavola_per_posizione` / `tavola_per_inchiostro` | 26 / 19 / 4 |
+| figure (didascalie) | 1089 (`voci_ocr2.jsonl`; 1046 nel vecchio corpus conservato in `voci.jsonl`) |
+| paragrafi di prosa | 334 |
+| caratteri (`testo_integrale`) | 612 125 |
+| voci senza flag | 100 (`flags` vuoti; storici in `flags_storici`: `tavola_non_nel_slice` 26, `tavola_per_posizione` 19, `tavola_per_inchiostro` 4, `_ambigua` 2) |
 | voci senza `pagina_tavola` | 0 — facsimile 100/100 (94 UNC + 6 Smithsonian: T4, T17, T23, T70, T78, T91) |
 | Supplemento | 51 fogli: 45 prosa, 4 tabelle, 2 paratesto; 209 877 caratteri (OCR2) |
 
 ## Testo tedesco (OCR Tesseract) e inglese (MIT) — fase 7
 
-- **Tedesco**: ri-OCR dei 264 fogli di testo dal facsimile con **Tesseract 5.3.4 +
+- **Tedesco**: ri-OCR dei fogli di testo dal facsimile con **Tesseract 5.3.4 +
   `deu_latf_fast`** (Fraktur), senza sudo: binari deb Ubuntu estratti in
   `.tools/root`, traineddata in `.tools/td` (+ `configs/tsv`);
   `ocr_tess.py` (output TSV con parole e coordinate in `data/ocr2/raw/`),
   `apply_ocr2.py` (voci → `data/corpus/voci_ocr2.jsonl`; vecchio OCR in
-  `ocr_1904`), `apply_ocr2_supp.py` (`supplemento_ocr2.jsonl`).
-  T17 resta dall'OCR `djvu.txt` Smithsonian (layout a colonne non gestito).
+  `ocr_1904`), `apply_ocr2_supp.py` (`supplemento_ocr2.jsonl`), `finalize_corpus.py`.
+  100/100 voci da OCR2 (T17 incluso: pagine Smithsonian n=90–91).
 - **Inglese**: traduzione **MIT** di `geometor/haeckel` (commit `e85c88f`,
   2026-12-12, © 2026 phiarchitect): `parse_en.py` → `data/en_geometor/en_plates.json`
   (100 tavole, 1105 blocchi figura) e `en_extra.json` (prefazione + 8 sezioni
   Supplemento + 4 tabelle). È l'unica traduzione EN completa open: la Dover
   1974 sostituì il testo, le edizioni moderne sono coperte da copyright.
-- **Sito**: ogni scheda tavola ha tab DE/EN (100/100), il Supplemento ha le
-  pagine `supplemento/en/*.html` (9), ricerca bilingue; link check 1859/0.
+- **Sito**: ogni scheda tavola ha tab DE/EN/IT (100/100), il Supplemento ha le
+  pagine `supplemento/en/*.html` e `supplemento/it/*.html` (9+9), ricerca
+  trilingue; link check 1931/0.
+
+## Italiano, QA e deploy (fase 8)
+
+- **Italiano**: `translate_it.py` (Gemini flash-lite via `GOOGLE_API_KEY`,
+  fallback `deepseek-chat`) traduce dall'inglese MIT 100 tavole
+  (`data/it_geometor/it_plates.json`, 1103 figure) e prefazione + 8 sezioni
+  Supplemento (`it_extra.json`), con struttura vincolata (JSON per tavola,
+  RST tokenizzato per il Supplemento e conteggi h2/h3/table/tr/li verificati).
+  È una **traduzione automatica non ufficiale**, dichiarata come tale nel sito.
+- **QA**: T17 ri-OCR con lo stesso motore e coordinate riportate in punti;
+  classi di grandezza canonicale (es. «II, III», «III–V»), nessuna ambigua;
+  `flags` vuoti (storici in `flags_storici`); `stats.json` aggiornato.
+- **Deploy**: GitHub Pages via `.github/workflows/pages.yml`; Netlify
+  (`netlify.toml`, deploy CLI `netlify deploy --prod --dir=site --no-build`) —
+  il sito Netlify è online ma il piano/team applica SSO a tutti i siti nuovi:
+  va disattivato in *Project configuration → Access & security → Visitor
+  access* oppure si usa GitHub Pages.
 
 ## Fonte
 

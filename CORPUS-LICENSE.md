@@ -22,6 +22,13 @@ I testi inglesi (`data/en_geometor/`, sezioni EN del sito) provengono da
 `data/en_geometor/LICENSE`. In caso di riuso conservare l'attribuzione
 "geometor/haeckel — MIT © 2026 phiarchitect".
 
+## Traduzione italiana (automatica, non ufficiale)
+
+Le sezioni italiane del sito (`data/it_geometor/`) sono generate
+automaticamente dall'inglese (traduzione MIT di geometor/haeckel) con un LLM
+(Gemini flash-lite). Non sono una traduzione editoriale: possono contenere
+imprecisioni. Sono distribuite con gli stessi dati sotto **CC BY 4.0**.
+
 ## Estrazione, dataset e script (CC BY 4.0)
 
 L'organizzazione del corpus (JSONL in `data/`), i metadati, la documentazione e

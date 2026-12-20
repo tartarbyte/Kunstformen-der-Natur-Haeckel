@@ -6,13 +6,12 @@
   "1": 50,
   "2": 50
  },
- "figure": 1046,
- "paragrafi": 275,
- "caratteri": 630802,
- "senza_flag": 27,
- "flag": {
-  "figure_mancanti": 38,
-  "figure_doppie": 32,
+ "figure": 1089,
+ "paragrafi": 334,
+ "caratteri": 612125,
+ "senza_flag": 100,
+ "flag": {},
+ "flag_storici": {
   "tavola_non_nel_slice": 26,
   "tavola_per_posizione": 19,
   "tavola_per_inchiostro": 4,
@@ -21,25 +20,18 @@
  "senza_pagina_tavola": [],
  "classi_grandezza": {
   "I": 25,
-  "I,II": 2,
+  "I, II": 3,
   "II": 26,
   "III": 22,
-  "II,III": 3,
-  "III-V": 1,
-  "I—IV": 1,
-  "II,I": 1,
+  "II, III": 14,
+  "III–V": 1,
+  "I–IV": 1,
   "V": 4,
   "IV": 2,
-  "III,II": 10,
-  "III,IV": 2,
-  "III II": 1
+  "III, IV": 2
  },
  "senza_classe": [],
- "classi_ambigue": [
-  15,
-  35,
-  97
- ],
+ "classi_ambigue": [],
  "classi_multiple": [
   5,
   9,
@@ -58,14 +50,29 @@
   94,
   95,
   96,
+  97,
   98
  ],
+ "fonti_testo": {
+  "ocr2_tesseract": 100
+ },
  "supplemento": {
   "fogli": 51,
-  "prosa": 45,
-  "tabelle": 4,
-  "paratesto": 2,
-  "caratteri": 214342,
-  "paragrafi": 304
+  "tipi": {
+   "paratesto": 2,
+   "prosa": 45,
+   "tabella": 4
+  },
+  "paragrafi": 1190,
+  "caratteri": 209877
+ },
+ "inglese": {
+  "tavole": 100,
+  "figure": 1103,
+  "supplementi": 9
+ },
+ "italiano": {
+  "tavole": 100,
+  "figure": 1103
  }
 }
