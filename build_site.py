@@ -82,12 +82,21 @@ footer.foot a{color:var(--acc)}
 .langtabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 ul.figs.en li{font-size:.88rem;line-height:1.45}
 .en-index a{color:var(--acc);text-decoration:none;font-family:system-ui,sans-serif;font-size:.88rem;margin-right:.6rem}
+.banner{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:1.1rem 1.3rem 1.2rem;margin:.6rem 0 1.1rem}
+.banner h1{margin:.1rem 0 .15rem}
+.banner p.sub{margin:.15rem 0 .45rem}
+.bmeta{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--mut);margin:0}
+.bmeta a{color:var(--acc);text-decoration:none}
+.lic{display:inline-block;border:1px solid var(--line);border-radius:3px;padding:0 .35em;font-size:.92em;color:var(--fg);text-decoration:none}
 """
 
 NAV = """<header class="site"><a class="brand" href="{p}index.html">Kunstformen der Natur</a><span class="sp"></span>
-<a href="{p}index.html">Indice</a> · <a href="{p}supplemento/index.html">Supplemento</a> · <a href="{p}cerca.html">Cerca</a></header>"""
-FOOT = """<footer class="foot">Ernst Haeckel, <i>Kunstformen der Natur</i> (1904) — facsimile: Internet Archive, copie UNC Chapel Hill
-(<code>kunstformenderna01haec</code>, <code>kunstformenderna02haec</code>) e Smithsonian Libraries/BHL (<code>KunstformenderN00Haec</code>), pubblico dominio; trascrizione tedesca: OCR Tesseract deu_latf sul facsimile (non riletta a mano); traduzione inglese: geometor/haeckel, licenza MIT (© 2026 phiarchitect); traduzione italiana: automatica (Gemini flash-lite, non ufficiale).</footer>"""
+<a href="{p}index.html">Indice</a> · <a href="{p}supplemento/index.html">Supplemento</a> · <a href="{p}cerca.html">Cerca</a> · <a href="https://github.com/tartarbyte/Kunstformen-der-Natur-Haeckel">GitHub</a></header>"""
+FOOT = """<footer class="foot">Ernst Haeckel, <i>Kunstformen der Natur</i> (Leipzig–Wien, Bibliographisches Institut, 1899–1904) — facsimile: Internet Archive, copie UNC Chapel Hill
+(<code>kunstformenderna01haec</code>, <code>kunstformenderna02haec</code>) e Smithsonian Libraries/BHL (<code>KunstformenderN00Haec</code>), pubblico dominio;
+trascrizione tedesca (OCR Tesseract <code>deu_latf_fast</code>): <b>Alessio Tartaro</b> — codice MIT, dati e trascrizione CC0 1.0;
+traduzione inglese: <a href="https://github.com/geometor/haeckel">geometor/haeckel</a>, licenza MIT (© 2026 phiarchitect).
+Codice e dataset: <a href="https://github.com/tartarbyte/Kunstformen-der-Natur-Haeckel">github.com/tartarbyte/Kunstformen-der-Natur-Haeckel</a>.</footer>"""
 
 
 def esc(s):
@@ -155,17 +164,25 @@ def build_gallery(entries):
         cls = ('<em>%s</em>' % esc(e["classe_grandezza"])) if e.get("classe_grandezza") else ""
         cards.append('<a class="card" href="tavola/%02d.html">%s<div class="cinfo"><b>Tafel %d</b>'
                      '<span>%s</span>%s</div></a>' % (n, med, n, esc(e["titolo"]), cls))
-    body = ('<h1>Kunstformen der Natur <small>Ernst Haeckel, 1904</small></h1>\n'
-            '<p class="sub">100 tavole litografiche · 100 voci (Tafel 17 dalla copia Smithsonian) · Supplemento (51 pp.) · testo tedesco, inglese e italiano</p>\n'
+    body = ('<div class="banner">'
+            '<h1>Kunstformen der Natur <small>Ernst Haeckel, 1899–1904</small></h1>\n'
+            '<p class="sub">100 tavole litografiche · testo tedesco (OCR Tesseract) e traduzione inglese (MIT) · Supplemento (51 pp.) · facsimile a colori</p>\n'
+            '<p class="bmeta">Progetto, trascrizione OCR e dataset: <a href="https://github.com/tartarbyte">Alessio Tartaro</a> · '
+            '<a href="https://github.com/tartarbyte/Kunstformen-der-Natur-Haeckel">codice e dataset su GitHub</a> · '
+            '<span class="lic">codice MIT</span> <span class="lic">dati e trascrizione CC0 1.0</span> '
+            '<span class="lic">facsimile pubblico dominio</span> '
+            '<span class="lic">traduzione EN MIT geometor/haeckel</span></p>\n'
+            '</div>\n'
             '<div class="grid">\n' + "\n".join(cards) + "\n</div>\n"
             '<p class="note">Scheda: facsimile della tavola, classificazione stampata, prosa di apertura e '
-            'didascalie delle figure. Ricerca in <a href="cerca.html">Cerca</a>.</p>')
+            'didascalie delle figure, in tedesco (OCR) e inglese. Ricerca in <a href="cerca.html">Cerca</a>. '
+            'Dati: <a href="data/voci_ocr2.jsonl">voci_ocr2.jsonl</a>, <a href="data/supplemento_ocr2.jsonl">supplemento_ocr2.jsonl</a>, '
+            '<a href="data/en_plates.json">en_plates.json</a> · <a href="data/README-LICENZE.md">licenze</a>.</p>')
     (OUT / "index.html").write_text(page("Kunstformen der Natur — indice delle tavole", body), encoding="utf-8")
 
 
-def build_plate(entries, nums, en=None, it=None):
+def build_plate(entries, nums, en=None):
     en = en or {}
-    it = it or {}
     for i, e in enumerate(entries):
         n = e["numero"]
         pt = e.get("pagina_tavola")
@@ -213,8 +230,7 @@ def build_plate(entries, nums, en=None, it=None):
         else:
             nota = "Pagine di testo: fogli %s." % ", ".join(str(x) for x in e.get("pagine", []))
         ep = en.get(str(n))
-        ip = it.get(str(n))
-        en_sec = it_sec = tabs = js = ""
+        en_sec = tabs = js = ""
         btns = ['<button class="on" data-l="de">Deutsch (OCR)</button>']
         if ep:
             ecls = ('<div class="cls">%s</div>' % ep["classificazione"]) if ep.get("classificazione") else ""
@@ -228,27 +244,17 @@ def build_plate(entries, nums, en=None, it=None):
                       '<a href="https://github.com/geometor/haeckel">geometor/haeckel</a></div>'
                       '%s%s%s</section>' % (ecls, eparas, efigblock))
             btns.append('<button data-l="en">English (MIT)</button>')
-        if ip:
-            icls = ('<div class="cls">%s</div>' % esc(ip.get("cls", ""))) if ip.get("cls") else ""
-            iparas = "\n".join("<p>%s</p>" % esc(x) for x in ip.get("paras", []))
-            ifigs = "\n".join("<li><b>%s</b> %s</li>" % (esc(f[0]), esc(f[1])) for f in ip.get("figs", []))
-            ifigblock = (('<h2>Figure (%d)</h2>\n<ul class="figs it">\n%s\n</ul>' % (len(ip.get("figs", [])), ifigs))
-                         if ip.get("figs") else '<p class="note">Nessuna didascalia di figura in questa tavola.</p>')
-            it_sec = ('<section class="text" id="it" hidden>'
-                      '<div class="cls">Traduzione italiana automatica (Gemini flash-lite, non ufficiale) — dall\'inglese MIT geometor/haeckel</div>'
-                      '%s%s%s</section>' % (icls, iparas, ifigblock))
-            btns.append('<button data-l="it">Italiano (auto)</button>')
-        if en_sec or it_sec:
+        if en_sec:
             tabs = '<div class="langtabs">%s</div>' % "".join(btns)
             js = ('<script>const B=document.querySelectorAll(".langtabs button");'
-                  'function sw(l){["de","en","it"].forEach(function(k){var s=document.querySelector("#"+k);if(s)s.hidden=(k!==l);});'
+                  'function sw(l){["de","en"].forEach(function(k){var s=document.querySelector("#"+k);if(s)s.hidden=(k!==l);});'
                   'B.forEach(b=>b.classList.toggle("on",b.dataset.l===l));}'
                   'B.forEach(b=>b.onclick=()=>sw(b.dataset.l));</script>')
         body = ('<a class="back" href="../index.html">← Indice delle tavole</a>'
                 '<h1>Tafel %d — %s %s</h1>%s%s'
-                '<div class="reading">%s<section class="text" id="de">%s%s%s%s</section>%s%s</div>%s%s'
+                '<div class="reading">%s<section class="text" id="de">%s%s%s%s</section>%s</div>%s%s'
                 '<p class="note">Testo tedesco: OCR Tesseract deu_latf sul facsimile, non riletto a mano. %s</p>'
-                % (n, esc(e["titolo"]), badge, sub, tabs, fig, cls, paras, figblock, zb, en_sec, it_sec, pager, js, nota))
+                % (n, esc(e["titolo"]), badge, sub, tabs, fig, cls, paras, figblock, zb, en_sec, pager, js, nota))
         (OUT / "tavola").mkdir(exist_ok=True)
         (OUT / "tavola" / ("%02d.html" % n)).write_text(
             page("Tafel %d — %s — Kunstformen der Natur" % (n, e["titolo"]), body, "../"), encoding="utf-8")
@@ -277,7 +283,7 @@ def build_supplement_extra(extra, lang, note):
     return " ".join('<a href="%s/%s.html">%s</a>' % (lang, k, esc(l)) for k, l in EN_LABELS)
 
 
-def build_supplement(supp, sezioni, en_links="", it_links=""):
+def build_supplement(supp, sezioni, en_links=""):
     (OUT / "supplemento").mkdir(exist_ok=True)
     # indice
     rows = []
@@ -297,9 +303,7 @@ def build_supplement(supp, sezioni, en_links="", it_links=""):
             '<table class="toc"><tr><th>Sezione</th><th>Pagine</th><th>Tipo</th><th>Fogli</th></tr>\n'
             + "\n".join(rows) + "\n</table>"
             + (('<p class="note" style="margin-top:1.2rem"><b>English translation (MIT, geometor/haeckel):</b></p>'
-                '<p class="en-index">%s</p>' % en_links) if en_links else "")
-            + (('<p class="note" style="margin-top:.8rem"><b>Traduzione italiana (automatica, non ufficiale):</b></p>'
-                '<p class="en-index">%s</p>' % it_links) if it_links else ""))
+                '<p class="en-index">%s</p>' % en_links) if en_links else ""))
     (OUT / "supplemento" / "index.html").write_text(
         page("Supplemento — Kunstformen der Natur", body, "../"), encoding="utf-8")
     # pagine
@@ -342,13 +346,11 @@ def build_supplement(supp, sezioni, en_links="", it_links=""):
             page(title + " — Kunstformen der Natur", body, "../"), encoding="utf-8")
 
 
-def build_search(entries, en=None, it=None):
+def build_search(entries, en=None):
     en = en or {}
-    it = it or {}
     idx = []
     for e in entries:
         ep = en.get(str(e["numero"])) or {}
-        ip = it.get(str(e["numero"])) or {}
         cols = " ".join([e.get("sottotitolo") or "", " ".join(e.get("classificazione", [])),
                          " ".join("%s %s" % (f["etichetta"], f.get("famiglia") or "")
                                   for f in e.get("figure", []))])
@@ -357,19 +359,15 @@ def build_search(entries, en=None, it=None):
             en_plain = " ".join([ep.get("classificazione_plain", ""),
                                  " ".join(re.sub(r"<[^>]+>", "", h) for h in ep.get("paragrafi", [])),
                                  " ".join(f.get("plain", "") for f in ep.get("figure", []))])
-        it_plain = ""
-        if ip:
-            it_plain = " ".join([ip.get("cls", ""), " ".join(ip.get("paras", [])),
-                                 " ".join("%s %s" % (f[0], f[1]) for f in ip.get("figs", []))])
         idx.append({"n": e["numero"], "t": e["titolo"], "c": e.get("classe_grandezza") or "",
-                    "k": cols, "e": en_plain, "i": it_plain})
+                    "k": cols, "e": en_plain})
     body = ('<a class="back" href="index.html">← Indice</a><h1>Cerca</h1>'
             '<p class="sub">Cerca per titolo, specie, famiglia o classificazione (tedesco OCR).</p>'
             '<input id="q" autofocus placeholder="es. Radiolaria, Circogonia, ostracion…">'
             '<p class="note" id="n"></p><ul id="res"></ul>'
             '<script>const IDX=%s;const q=document.getElementById("q"),res=document.getElementById("res"),nn=document.getElementById("n");'
             'function f(){const s=q.value.toLowerCase().trim();if(!s){res.innerHTML="";nn.textContent="";return;}'
-            'const h=IDX.filter(x=>(x.t+" "+x.k+" "+x.c+" "+(x.e||"")+" "+(x.i||"")).toLowerCase().includes(s));nn.textContent=h.length+" risultati";'
+            'const h=IDX.filter(x=>(x.t+" "+x.k+" "+x.c+" "+(x.e||"")).toLowerCase().includes(s));nn.textContent=h.length+" risultati";'
             'res.innerHTML=h.map(x=>`<li><a href="tavola/${String(x.n).padStart(2,"0")}.html">Tafel ${x.n} — ${x.t}</a> <span class="note">classe ${x.c}</span></li>`).join("");}'
             'q.addEventListener("input",f);</script>') % json.dumps(idx, ensure_ascii=False)
     (OUT / "cerca.html").write_text(page("Cerca — Kunstformen der Natur", body), encoding="utf-8")
@@ -388,10 +386,6 @@ def main():
     en = json.loads(en_path.read_text(encoding="utf-8")) if en_path.exists() else {}
     extra_path = BASE / "data/en_geometor/en_extra.json"
     en_extra = json.loads(extra_path.read_text(encoding="utf-8")) if extra_path.exists() else None
-    it_path = BASE / "data/it_geometor/it_plates.json"
-    it = json.loads(it_path.read_text(encoding="utf-8")) if it_path.exists() else {}
-    it_extra_path = BASE / "data/it_geometor/it_extra.json"
-    it_extra = json.loads(it_extra_path.read_text(encoding="utf-8")) if it_extra_path.exists() else None
     sezioni = json.loads((CORPUS / "supplemento_sezioni.json").read_text(encoding="utf-8"))
     pmap = {p["seq"]: p["pdf_page"] for p in load(BASE / "data/vol2/pagine.jsonl")}
     for r in supp:
@@ -403,6 +397,18 @@ def main():
               "stats.json", "supplemento_sezioni.json"):
         if (CORPUS / f).exists():
             shutil.copyfile(CORPUS / f, OUT / "data" / f)
+    en_src = BASE / "data" / "en_geometor" / "en_plates.json"
+    if en_src.exists():
+        shutil.copyfile(en_src, OUT / "data" / "en_plates.json")
+    for src, name in ((BASE / "data" / "en_geometor" / "LICENSE", "LICENSE_geometor_haeckel_MIT.txt"),
+                      (BASE / "LICENSE", "LICENSE_MIT.txt"),
+                      (BASE / "CORPUS-LICENSE.md", "LICENZE.md"),
+                      (BASE / "data" / "README-LICENZE.md", "README-LICENZE.md")):
+        if src.exists():
+            shutil.copyfile(src, OUT / "data" / name)
+    stale = OUT / "supplemento" / "it"
+    if stale.exists():
+        shutil.rmtree(stale)
     if not a.skip_img:
         n = do_images(entries, supp)
         print("immagini renderizzate:", n)
@@ -410,14 +416,12 @@ def main():
         return 0
     nums = [e["numero"] for e in entries]
     build_gallery(entries)
-    build_plate(entries, nums, en, it)
+    build_plate(entries, nums, en)
     en_links = build_supplement_extra(en_extra, "en",
                                       'English translation — MIT © 2026 phiarchitect, '
                                       '<a href="https://github.com/geometor/haeckel">geometor/haeckel</a>')
-    it_links = build_supplement_extra(it_extra, "it",
-                                      "Traduzione italiana automatica (Gemini flash-lite, non ufficiale)")
-    build_supplement(supp, sezioni, en_links, it_links)
-    build_search(entries, en, it)
+    build_supplement(supp, sezioni, en_links)
+    build_search(entries, en)
     print("sito:", OUT, "| tavole", len(entries), "| fogli supplemento", len(supp))
     return 0
 

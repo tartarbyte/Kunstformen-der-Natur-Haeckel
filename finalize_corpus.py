@@ -58,8 +58,6 @@ def main():
     sup = [json.loads(l) for l in open(C / "supplemento_ocr2.jsonl", encoding="utf-8")]
     en_p = BASE / "data" / "en_geometor" / "en_plates.json"
     en = json.loads(en_p.read_text(encoding="utf-8")) if en_p.exists() else {}
-    it_p = BASE / "data" / "it_geometor" / "it_plates.json"
-    it = json.loads(it_p.read_text(encoding="utf-8")) if it_p.exists() else {}
     stats = {
         "schema_version": "1",
         "voci": len(entries),
@@ -83,7 +81,6 @@ def main():
                         "caratteri": sum(r.get("caratteri", 0) for r in sup)},
         "inglese": {"tavole": len(en), "figure": sum(len(v.get("figure", [])) for v in en.values()),
                     "supplementi": 9},
-        "italiano": {"tavole": len(it), "figure": sum(len(v.get("figs", [])) for v in it.values())},
     }
     (C / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
     print("finalize:", stats["voci"], "voci | figure", stats["figure"], "| par", stats["paragrafi"],

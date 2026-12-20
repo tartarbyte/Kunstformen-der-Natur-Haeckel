@@ -607,6 +607,39 @@ scandata 327 KB), manifest `data/vol2/manifest.sqlite`, log
    GitHub Pages.
 2. Eventuale rilettura umana della traduzione italiana (ora automatica).
 
+---
+
+## Fase 9 — ritiro italiano, licenza CC0, banner/crediti/link repo, check finale (2026-12-20)
+
+- Verifica versione italiana: esiste solo l'edizione UTET 1900–1901 *Forme
+  artistiche della natura* (trad. Daniele Rosa, in-folio, 50 tavole sciolte;
+  prima serie), nessuna digitalizzazione open (Internet Archive, Google Books,
+  HathiTrust, Internet Culturale, Wikisource, LiberLibre: zero); `z-lib.sk`
+  dietro anti-bot DiamWall (HTTP 517/Access Denied da cloud e locale);
+  Anna's Archive irraggiungibile e chiuso (notizie dic. 2026). Traduzione
+  automatica giudicata scadente dal proprietario → **rimossa**.
+- Rimozione: eliminati `translate_it.py`, `data/it_geometor/` (100+2 file),
+  `site/supplemento/it/`; `build_site.py` tornato a DE/EN (tab, ricerca,
+  Supplemento), `finalize_corpus.py` senza blocco italiano, stats senza voce
+  italiano; pulizia automatica della cartella stale in build.
+- Licenze: dati/trascrizione/sito da CC BY 4.0 a **CC0 1.0** (dedica nel
+  `CORPUS-LICENSE.md`); codice MIT; EN MIT © 2026 phiarchitect invariata;
+  nuovo `data/README-LICENZE.md` copiato in `site/data/` con `LICENZE.md`,
+  `LICENSE_MIT.txt`, `LICENSE_geometor_haeckel_MIT.txt` e link agli stessi
+  dataset (`voci_ocr2.jsonl`, `supplemento_ocr2.jsonl`, `en_plates.json`).
+- Banner e crediti: nuovo blocco banner in home (titolo, sottotitolo DE/EN,
+  crediti «Alessio Tartaro», badge licenze, link repo GitHub) e footer con
+  crediti/licenze/repo; link «GitHub» in header su tutte le pagine; README
+  aggiornato con autore, repo, licenze CC0.
+- Check complessivo (`checks/check_all.py`): 100/100 voci (1–100), 100
+  facsimile, 1 089 figure, 334 paragrafi, 612 125 caratteri, 0 senza classe,
+  0 senza pagina tavola; EN 100/100 (1 103 blocchi figura) + 9 pagine
+  supplemento/en; 0 riferimenti italiani residui nel sito; link interni 0
+  rotti; HTTP 200 su pagine campione (indice, tavole 01/17/62/91, supplemento
+  p163, en/tables, cerca).
+- Deploy: commit e push su `main`; workflow Pages rieseguito; Netlify
+  rideployato (`--no-build`). Pendente: toggle SSO Netlify.
+
 
 
 

@@ -6,16 +6,16 @@ testo descrittivo per tavola + *Supplement-Heft* (51 pp. di prosa, 4 tabelle
 sistematiche, elenco delle classi di grandezza).
 
 Progetto gemello di quelli su GDLI, Traina e Ripa: trascrizione dal facsimile,
-struttura per voce, sito di lettura trilingue (tedesco OCR, inglese MIT,
-italiano automatico).
+struttura per voce, sito di lettura bilingue (tedesco OCR + inglese MIT).
+A cura di **Alessio Tartaro** ([tartarbyte](https://github.com/tartarbyte)).
 
 > 🌐 **Sito**: GitHub Pages <https://tartarbyte.github.io/Kunstformen-der-Natur-Haeckel/>
 > · Netlify <https://kunstformen-der-natur-haeckel.netlify.app>
-> 📦 **Dataset**: `data/corpus/voci_ocr2.jsonl`, `supplemento_ocr2.jsonl`,
-> `data/en_geometor/en_plates.json`, `data/it_geometor/it_plates.json`
-> 📜 **Licenza**: codice MIT · dati CC BY 4.0 · facsimili e testo in pubblico
-> dominio · traduzione inglese MIT (© 2026 phiarchitect, geometor/haeckel) ·
-> traduzione italiana automatica (non ufficiale)
+> 📦 **Repo e dataset**: <https://github.com/tartarbyte/Kunstformen-der-Natur-Haeckel>
+> (`data/corpus/voci_ocr2.jsonl`, `supplemento_ocr2.jsonl`, `data/en_geometor/en_plates.json`)
+> 📜 **Licenza**: codice MIT · dati, trascrizione OCR e sito **CC0 1.0** (pubblico
+> dominio) · facsimili e testo di Haeckel in pubblico dominio · traduzione
+> inglese MIT (© 2026 phiarchitect, geometor/haeckel)
 
 ## Stato
 
@@ -47,26 +47,28 @@ copia UNC + T17 «Porpema» dalla copia Smithsonian; Supplemento strutturato) e
   (100 tavole, 1105 blocchi figura) e `en_extra.json` (prefazione + 8 sezioni
   Supplemento + 4 tabelle). È l'unica traduzione EN completa open: la Dover
   1974 sostituì il testo, le edizioni moderne sono coperte da copyright.
-- **Sito**: ogni scheda tavola ha tab DE/EN/IT (100/100), il Supplemento ha le
-  pagine `supplemento/en/*.html` e `supplemento/it/*.html` (9+9), ricerca
-  trilingue; link check 1931/0.
+- **Sito**: ogni scheda tavola ha tab DE/EN (100/100), il Supplemento ha le
+  pagine `supplemento/en/*.html` (9), ricerca bilingue; link check 0 rotti.
 
-## Italiano, QA e deploy (fase 8)
+## QA, deploy e ritiro dell'italiano (fase 8)
 
-- **Italiano**: `translate_it.py` (Gemini flash-lite via `GOOGLE_API_KEY`,
-  fallback `deepseek-chat`) traduce dall'inglese MIT 100 tavole
-  (`data/it_geometor/it_plates.json`, 1103 figure) e prefazione + 8 sezioni
-  Supplemento (`it_extra.json`), con struttura vincolata (JSON per tavola,
-  RST tokenizzato per il Supplemento e conteggi h2/h3/table/tr/li verificati).
-  È una **traduzione automatica non ufficiale**, dichiarata come tale nel sito.
-- **QA**: T17 ri-OCR con lo stesso motore e coordinate riportate in punti;
-  classi di grandezza canonicale (es. «II, III», «III–V»), nessuna ambigua;
-  `flags` vuoti (storici in `flags_storici`); `stats.json` aggiornato.
-- **Deploy**: GitHub Pages via `.github/workflows/pages.yml`; Netlify
-  (`netlify.toml`, deploy CLI `netlify deploy --prod --dir=site --no-build`) —
-  il sito Netlify è online ma il piano/team applica SSO a tutti i siti nuovi:
-  va disattivato in *Project configuration → Access & security → Visitor
-  access* oppure si usa GitHub Pages.
+- Traduzione italiana automatica: generata con Gemini flash-lite, poi
+  **rimossa** (nessuna edizione italiana open: la UTET 1901 *Forme artistiche
+  della natura* di D. Rosa, 50 tavole, non è digitalizzata; ombrellibri
+  inaccessibili; qualità scadente). `translate_it.py` e `data/it_geometor/`
+  eliminati; sito di nuovo DE/EN.
+- **QA**: T17 ri-OCR con lo stesso motore (coordinate riportate in punti;
+  14 gruppi figura, 4 938 char) → OCR2 100/100; classi di grandezza canoniche
+  («II, III», «III–V»; 18 multiclasse, 0 ambigue); `flags` vuoti (storici in
+  `flags_storici`); `stats.json` aggiornato.
+- **Deploy**: GitHub Pages via workflow; Netlify (deploy CLI `--no-build`) —
+  online ma con SSO di team (401): serve il toggle UI *Visitor access*, oppure
+  usare GitHub Pages.
+- **Licenze/crediti**: dati, trascrizione, sito e dataset passati da CC BY 4.0
+  a **CC0 1.0**; codice MIT; EN resta MIT geometor/haeckel; banner con crediti
+  (Alessio Tartaro), badge licenze, link al repo GitHub in header/footer e
+  copia delle licenze in `site/data/` (`README-LICENZE.md`, `LICENZE.md`,
+  `LICENSE_MIT.txt`, `LICENSE_geometor_haeckel_MIT.txt`).
 
 ## Fonte
 

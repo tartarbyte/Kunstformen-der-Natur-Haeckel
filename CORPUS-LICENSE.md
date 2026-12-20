@@ -1,4 +1,7 @@
-# Licenza del corpus e dei dati
+# Licenze del corpus e dei dati — Kunstformen der Natur
+
+Progetto, trascrizione OCR, dataset e sito: **Alessio Tartaro** ([tartarbyte](https://github.com/tartarbyte)) —
+<https://github.com/tartarbyte/Kunstformen-der-Natur-Haeckel>
 
 ## Opera e facsimili (pubblico dominio)
 
@@ -8,39 +11,34 @@ Facsimili: Internet Archive, copie UNC Chapel Hill (`kunstformenderna01haec`,
 `kunstformenderna02haec`) e Smithsonian Libraries/BHL
 (`KunstformenderN00Haec`), pubblico dominio.
 
-## Trascrizione tedesca
+## Trascrizione tedesca (OCR Tesseract)
 
 OCR automatico (Tesseract 5.3.4 + `deu_latf_fast`, tessdata Apache-2.0) sui
-facsimili in pubblico dominio, non riletta a mano (per T17: OCR `djvu.txt`
-della copia Smithsonian). Correggibile e riutilizzabile liberamente.
+facsimili in pubblico dominio, non riletta a mano. Correggibile e
+riutilizzabile liberamente.
 
-## Traduzione inglese (MIT, © 2026 phiarchitect)
+## Dataset, trascrizione e sito (CC0 1.0 Universal — pubblico dominio)
+
+Con l'atto di dedica qui sotto, i diritti d'autore — nella misura massima
+consentita dalla legge — sono rinunciati in favore del **pubblico dominio**,
+secondo **Creative Commons Zero 1.0 Universal (CC0 1.0)**:
+<https://creativecommons.org/publicdomain/zero/1.0/>
+
+> To the extent possible under law, Alessio Tartaro has waived all copyright
+> and related or neighboring rights to the OCR transcription, the structured
+> dataset (`data/corpus/`), the generated site and its text. This work is
+> published from Italy.
+
+Nessuna attribuzione è obbligatoria (è comunque gradita: «Alessio Tartaro
+(tartarbyte) — github.com/tartarbyte/Kunstformen-der-Natur-Haeckel»).
+
+## Traduzione inglese (MIT, © 2026 phiarchitect) — licenza di terzi
 
 I testi inglesi (`data/en_geometor/`, sezioni EN del sito) provengono da
 **geometor/haeckel** (<https://github.com/geometor/haeckel>, commit
 `e85c88fa`, 2026-12-12), distribuito sotto licenza MIT — vedi
 `data/en_geometor/LICENSE`. In caso di riuso conservare l'attribuzione
 "geometor/haeckel — MIT © 2026 phiarchitect".
-
-## Traduzione italiana (automatica, non ufficiale)
-
-Le sezioni italiane del sito (`data/it_geometor/`) sono generate
-automaticamente dall'inglese (traduzione MIT di geometor/haeckel) con un LLM
-(Gemini flash-lite). Non sono una traduzione editoriale: possono contenere
-imprecisioni. Sono distribuite con gli stessi dati sotto **CC BY 4.0**.
-
-## Estrazione, dataset e script (CC BY 4.0)
-
-L'organizzazione del corpus (JSONL in `data/`), i metadati, la documentazione e
-gli esiti delle verifiche sono distribuiti sotto **Creative Commons Attribution
-4.0 International (CC BY 4.0)**: <https://creativecommons.org/licenses/by/4.0/>
-
-Puoi usarli liberamente, anche commercialmente, a patto di riconoscere
-l'autore:
-
-> Estrazione e dataset: Alessio Tartaro (tartarbyte) —
-> `github.com/tartarbyte/Kunstformen-der-Natur-Haeckel`, da E. Haeckel,
-> *Kunstformen der Natur* (1904), facsimili Internet Archive / Smithsonian.
 
 ## Codice (MIT)
 
