@@ -11,6 +11,10 @@ Facsimili: Internet Archive, copie UNC Chapel Hill (`kunstformenderna01haec`,
 `kunstformenderna02haec`) e Smithsonian Libraries/BHL
 (`KunstformenderN00Haec`), pubblico dominio.
 
+Tafel 17 (Porpema): facsimile — Biodiversity Heritage Library / Smithsonian
+Libraries (DOI `10.5962/bhl.title.102214`, scansione IA `KunstformenderN00Haec`,
+foglio BookReader 92); pagina assente nella copia UNC usata per le altre tavole.
+
 ## Trascrizione tedesca (OCR Tesseract)
 
 OCR automatico (Tesseract 5.3.4 + `deu_latf_fast`, tessdata Apache-2.0) sui

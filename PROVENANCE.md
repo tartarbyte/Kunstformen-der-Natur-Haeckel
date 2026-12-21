@@ -640,6 +640,31 @@ scandata 327 KB), manifest `data/vol2/manifest.sqlite`, log
 - Deploy: commit e push su `main`; workflow Pages rieseguito; Netlify
   rideployato (`--no-build`). Pendente: toggle SSO Netlify.
 
+## Fase 10 — Facsimile Tafel 17 / Porpema (2026-12-21)
+
+- Premessa verificata: il Pages live serviva ancora `tavola/17.html` con
+  `noimg` «tavola non presente nel facsimile UNC» e `/img/tavole/17.jpg` 404,
+  benché il sorgente avesse già `pagina_tavola.fonte=smithsonian`. Causa:
+  `build_site.do_images()` legge `pagina_tavola.img_src`, assente sul record
+  T17; `site/` è gitignored, quindi i build CI non potevano ricreare l'immagine.
+- Fonte: scansione Smithsonian Libraries / BHL, Internet Archive
+  `KunstformenderN00Haec` (foglio BookReader 92), titolo BHL DOI
+  `10.5962/bhl.title.102214` (verificato via Crossref); pubblico dominio
+  (Haeckel † 1919). Pagina assente nella copia UNC usata per le altre tavole.
+- File: `data/recuperi/raw/tavola_17.jpg` derivato dall'originale tracciato
+  1844×2634 → 1280×1828, 452 943 B, JPEG q82 (stessa larghezza delle tavole
+  16/18; nessun upscale, ritaglio o filtro); grezzo sorgente intatto.
+- Dati: `pagina_tavola.img_src` e campo `provenienza.facsimile` su T17 in
+  `voci.jsonl` e `voci_ocr2.jsonl`; `build_site.py` rende la riga di
+  provenienza; aggiornate `CORPUS-LICENSE.md` e `data/README-LICENZE.md`.
+  Prosa e didascalie non toccate.
+- QA: build da `site/` pulito → 100 tavole + 51 fogli; `checks/check_all.py`
+  TUTTO OK; 0 note di assenza nel generato; scheda 17 con `<img>` e
+  provenienza, indice con thumbnail; immagine verificata visivamente come
+  Tafel 17 — Porpema (Fig. 1–12; non 7 né 26).
+- Separato, non toccato: l'OCR DE della 17 resta visibilmente corrotto
+  («Desselfiere», «Prdnung») — task di rilettura a parte.
+
 
 
 

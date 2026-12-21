@@ -224,9 +224,11 @@ def build_plate(entries, nums, en=None):
             ('<a href="%02d.html">Tafel %d →</a>' % (nxt, nxt)) if nxt else "<span></span>")
         badge = ('<span class="badge">classe %s</span>' % esc(e["classe_grandezza"])) if e.get("classe_grandezza") else ""
         sub = ('<p class="sub">%s</p>' % esc(e["sottotitolo"])) if e.get("sottotitolo") else ""
-        if e.get("provenienza"):
-            nota = ("Testo e facsimile dalla copia Smithsonian (%s): la Tafel 17 manca nella copia UNC."
-                    % esc(e["provenienza"].get("item")))
+        pr = e.get("provenienza") or {}
+        if pr.get("facsimile"):
+            nota = "Facsimile: " + esc(pr["facsimile"])
+        elif pr.get("item"):
+            nota = "Testo e facsimile dalla copia Smithsonian (%s)." % esc(pr["item"])
         else:
             nota = "Pagine di testo: fogli %s." % ", ".join(str(x) for x in e.get("pagine", []))
         ep = en.get(str(n))
