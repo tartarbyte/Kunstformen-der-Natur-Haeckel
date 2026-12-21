@@ -359,15 +359,16 @@ def build_search(entries, en=None):
             en_plain = " ".join([ep.get("classificazione_plain", ""),
                                  " ".join(re.sub(r"<[^>]+>", "", h) for h in ep.get("paragrafi", [])),
                                  " ".join(f.get("plain", "") for f in ep.get("figure", []))])
+        nome_ocr = e.get("nome_ocr") or ""
         idx.append({"n": e["numero"], "t": e["titolo"], "c": e.get("classe_grandezza") or "",
-                    "k": cols, "e": en_plain})
+                    "k": cols, "e": en_plain, "nome_ocr": nome_ocr})
     body = ('<a class="back" href="index.html">← Indice</a><h1>Cerca</h1>'
             '<p class="sub">Cerca per titolo, specie, famiglia o classificazione (tedesco OCR).</p>'
             '<input id="q" autofocus placeholder="es. Radiolaria, Circogonia, ostracion…">'
             '<p class="note" id="n"></p><ul id="res"></ul>'
             '<script>const IDX=%s;const q=document.getElementById("q"),res=document.getElementById("res"),nn=document.getElementById("n");'
             'function f(){const s=q.value.toLowerCase().trim();if(!s){res.innerHTML="";nn.textContent="";return;}'
-            'const h=IDX.filter(x=>(x.t+" "+x.k+" "+x.c+" "+(x.e||"")).toLowerCase().includes(s));nn.textContent=h.length+" risultati";'
+            'const h=IDX.filter(x=>(x.t+" "+x.k+" "+x.c+" "+(x.e||"")+" "+(x.nome_ocr||"")).toLowerCase().includes(s));nn.textContent=h.length+" risultati";'
             'res.innerHTML=h.map(x=>`<li><a href="tavola/${String(x.n).padStart(2,"0")}.html">Tafel ${x.n} — ${x.t}</a> <span class="note">classe ${x.c}</span></li>`).join("");}'
             'q.addEventListener("input",f);</script>') % json.dumps(idx, ensure_ascii=False)
     (OUT / "cerca.html").write_text(page("Cerca — Kunstformen der Natur", body), encoding="utf-8")

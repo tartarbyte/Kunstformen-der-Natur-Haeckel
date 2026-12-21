@@ -318,7 +318,7 @@ scandata 327 KB), manifest `data/vol2/manifest.sqlite`, log
 - `--volume` (record `volume=2`); `classify` → «supplemento» se `pagina` non è
   None (48 fogli); `indice`/`ia`/`supplemento` chiudono la voce corrente (`cur=None`).
 - `HEAD_RE`: lookbehind `(?![0-9A-Za-z])`, 1–3 cifre (Tafel 100), separatori
-  anche `•.*` (T84 «Reifet 84. - • Navioula.»).
+  anche `•.*` (T84 «Reifet 84. - • Navicula.»).
 
 ### Esito vol. 2
 - **50 voci** (Tafel 51–100 completo), 525 figure, 327 827 caratteri;
