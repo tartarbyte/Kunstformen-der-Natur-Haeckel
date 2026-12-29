@@ -10,7 +10,6 @@ struttura per voce, sito di lettura bilingue (tedesco OCR + inglese MIT).
 A cura di **Alessio Tartaro** ([tartarbyte](https://github.com/tartarbyte)).
 
 > 🌐 **Sito**: GitHub Pages <https://tartarbyte.github.io/Kunstformen-der-Natur-Haeckel/>
-> · Netlify <https://kunstformen-der-natur-haeckel.netlify.app>
 > 📦 **Repo e dataset**: <https://github.com/tartarbyte/Kunstformen-der-Natur-Haeckel>
 > (`data/corpus/voci_ocr2.jsonl`, `supplemento_ocr2.jsonl`, `data/en_geometor/en_plates.json`)
 > 📜 **Licenza**: codice MIT · dati, trascrizione OCR e sito **CC0 1.0** (pubblico
@@ -19,9 +18,9 @@ A cura di **Alessio Tartaro** ([tartarbyte](https://github.com/tartarbyte)).
 
 ## Stato
 
-Fase 4 — **corpus consolidato** in `data/corpus/` (100 voci tavola: 99 dalla
-copia UNC + T17 «Porpema» dalla copia Smithsonian; Supplemento strutturato) e
-**sito di lettura statico** in `site/`. Nessun commit, nessuna pubblicazione.
+Pubblicato su **GitHub Pages** (fase 8 completata) — **corpus consolidato** in
+`data/corpus/` (100 voci tavola: 99 dalla copia UNC + T17 «Porpema» dalla copia
+Smithsonian; Supplemento strutturato) e **sito di lettura statico** in `site/`.
 
 | numeri | valore |
 |---|---|
@@ -44,7 +43,7 @@ copia UNC + T17 «Porpema» dalla copia Smithsonian; Supplemento strutturato) e
   100/100 voci da OCR2 (T17 incluso: pagine Smithsonian n=90–91).
 - **Inglese**: traduzione **MIT** di `geometor/haeckel` (commit `e85c88f`,
   2026-12-12, © 2026 phiarchitect): `parse_en.py` → `data/en_geometor/en_plates.json`
-  (100 tavole, 1105 blocchi figura) e `en_extra.json` (prefazione + 8 sezioni
+  (100 tavole, 1103 blocchi figura) e `en_extra.json` (prefazione + 8 sezioni
   Supplemento + 4 tabelle). È l'unica traduzione EN completa open: la Dover
   1974 sostituì il testo, le edizioni moderne sono coperte da copyright.
 - **Sito**: ogni scheda tavola ha tab DE/EN (100/100), il Supplemento ha le
@@ -92,6 +91,11 @@ parse_supplement.py     Supplemento -> supplemento.jsonl + sezioni.json
 recover_t17.py          T17 «Porpema» dalla copia Smithsonian -> data/t17/voci_t17.jsonl
 validate_entries.py     controlli e copertura per voce
 build_corpus.py         v1+v2(+T17) -> data/corpus/ + stats.json (consolidamento)
+ocr_tess.py             OCR Tesseract (deu_latf_fast) -> data/ocr2/raw/
+apply_ocr2.py           applica OCR2 alle voci -> data/corpus/voci_ocr2.jsonl
+apply_ocr2_supp.py      applica OCR2 al Supplemento -> data/corpus/supplemento_ocr2.jsonl
+finalize_corpus.py      finalizza corpus, classi, flag e stats.json
+checks/check_all.py     QA complessivo corpus + sito + link interni
 data/pilot/             vol. 1 (raw, pagine.jsonl, voci.jsonl, manifest)
 data/vol2/              vol. 2 + Supplemento (raw, pagine.jsonl, voci.jsonl, …)
 data/t17/               T17 «Porpema» (testo + facsimile dalla copia Smithsonian)

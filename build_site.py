@@ -103,12 +103,21 @@ def esc(s):
     return html.escape(s or "", quote=True)
 
 
-def page(title, body, prefix=""):
-    return ("<!doctype html>\n<html lang=\"de\">\n<head>\n<meta charset=\"utf-8\">\n"
+DEFAULT_DESC = "Ernst Haeckel, Kunstformen der Natur (1899–1904): 100 lithographic plates with bilingual German OCR and English text, facsimiles, and Supplement."
+
+
+def page(title, body, prefix="", lang="de", description=None):
+    desc = esc(description or DEFAULT_DESC)
+    t = esc(title)
+    return ("<!doctype html>\n<html lang=\"%s\">\n<head>\n<meta charset=\"utf-8\">\n"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n"
+            "<meta name=\"description\" content=\"%s\">\n"
+            "<meta property=\"og:title\" content=\"%s\">\n"
+            "<meta property=\"og:description\" content=\"%s\">\n"
+            "<meta property=\"og:type\" content=\"website\">\n"
             "<title>%s</title>\n<link rel=\"stylesheet\" href=\"%sassets/style.css\">\n</head>\n"
             "<body>\n%s\n<main class=\"wrap\">\n%s\n</main>\n%s\n</body>\n</html>\n"
-            % (esc(title), prefix, NAV.format(p=prefix), body, FOOT))
+            % (esc(lang), desc, t, desc, t, prefix, NAV.format(p=prefix), body, FOOT))
 
 
 def load(p):
@@ -281,7 +290,7 @@ def build_supplement_extra(extra, lang, note):
                 '<h1>%s</h1><p class="note">%s</p>'
                 '<section class="text">%s</section>'
                 '<nav class="pager"><a href="../index.html">← Indice del Supplemento</a></nav>' % (esc(label), note, src["html"]))
-        (d / ("%s.html" % key)).write_text(page(label + " — Kunstformen der Natur", body, "../../"), encoding="utf-8")
+        (d / ("%s.html" % key)).write_text(page(label + " — Kunstformen der Natur", body, "../../", lang="en"), encoding="utf-8")
     return " ".join('<a href="%s/%s.html">%s</a>' % (lang, k, esc(l)) for k, l in EN_LABELS)
 
 
